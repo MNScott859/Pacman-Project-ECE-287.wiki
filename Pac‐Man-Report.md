@@ -63,8 +63,7 @@ maze_data.vh | The maze,stored as constants.
 <ul dir="ltr">
 <li><strong>On the board:</strong> the finished game runs on the DE1-SoC with a VGA monitor, and photos and a video were taken.</li>
 <li><strong>Maze check:</strong> a script confirms every open tile is reachable. The maze has 276 pellets and no dead ends.</li>
-<li><strong>Rules model:</strong> a Python copy of the game rules ate all 276 pellets and scored 2760. In 40 random-play runs, nothing entered a wall, and every game ended after exactly 3 deaths.</li>
-<li><strong>Testbenches:</strong> two ModelSim testbenches are included. [Add results here once you have run them.]</li>
+<li><strong>Testbenches:</strong> two ModelSim testbenches are included. </li>
 </ul>
 <h3 dir="ltr">Limitations and next steps</h3>
 <ul dir="ltr">
