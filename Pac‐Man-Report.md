@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h2 dir="ltr">Pac-Man on the DE1-SoC FPGA</h2>
-<p dir="ltr"><strong>Author:</strong> [your name]  <strong>Course:</strong> [course name]  <strong>Date:</strong> December 2026</p>
+<p dir="ltr"><strong>Author:</strong> Michael Scott  <strong>Course:</strong> ECE 287  <strong>Date:</strong> December 2026</p>
 <h3 dir="ltr">Summary</h3>
 <p dir="ltr">This project is a complete Pac-Man game built entirely in hardware. It is written in Verilog and runs on the FPGA of a Terasic DE1-SoC board. There is no processor and no software. The game shows on a monitor through the VGA port, and the board's buttons, switches, displays and LEDs act as the controls and scoreboard.</p>
 <h3 dir="ltr">What it does</h3>
