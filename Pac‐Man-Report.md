@@ -42,9 +42,11 @@ game_logic | The rules: a state machine, movement, ghosts, pellets, score and li
 renderer | Picks the color of every pixel from the current game state.
 
 score_display, hex7seg | Turn the score and lives into 7-segment digits.
+<img width="188" height="408" alt="20261211_104025" src="https://github.com/user-attachments/assets/e72d7111-f23d-4403-b1f3-c256b5b4cd2f" />
+<img width="188" height="408" alt="20261211_104032" src="https://github.com/user-attachments/assets/fcd1cb6c-48e9-4127-af30-1257bf28e04f" />
 
-maze_data.vh | The maze, stored as constants.
-
+maze_data.vh | The maze,stored as constants.
+<img width="188" height="408" alt="20261211_104016" src="https://github.com/user-attachments/assets/9658c9da-78d9-4582-ab3b-a23b4102118d" />
 </div><!--EndFragment-->
 </body>
 </html>
@@ -72,3 +74,6 @@ maze_data.vh | The maze, stored as constants.
 <li>There is no on-screen text and no sound.</li></ul><!--EndFragment-->
 </body>
 </html>
+
+https://github.com/user-attachments/assets/ab2c6c34-2edf-419c-9a74-604f15f40da7
+
